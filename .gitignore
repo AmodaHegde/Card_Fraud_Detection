@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Local data & model artifacts
+*.csv
+*.parquet
+*.pkl
+*.joblib
+*.h5
+*.onnx
+
+# Environment & OS files
+.env
+.DS_Store
+
+#others
+visa-elt-pipeline.json
+visa-elt-pipeline.dbpipeline.json
