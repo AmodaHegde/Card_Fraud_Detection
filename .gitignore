@@ -7,6 +7,9 @@ __pycache__/
 .venv/
 venv/
 
+data/
+
+
 # Local data & model artifacts
 *.csv
 *.parquet
@@ -14,7 +17,6 @@ venv/
 *.joblib
 *.h5
 *.onnx
-
 # Environment & OS files
 .env
 .DS_Store
