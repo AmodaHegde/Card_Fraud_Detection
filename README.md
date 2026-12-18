@@ -1,5 +1,10 @@
 # Visa Transaction Simulation and Lakehouse Pipeline
 
+Note: This is an ongoing project, and as of 18/12, the following are completed:
+1. Databricks pipelines
+2. FastAPI dimensions, facts generator (synthetic data)
+3. Transactions with fraud generator
+
 This repository is a synthetic card-payment data project. It generates customer,
 card, merchant, channel, and transaction CSVs; serves a small FastAPI service for
 simulating and scoring transactions; and contains Databricks Lakeflow Spark
@@ -9,17 +14,8 @@ build cleaned, dimension-enriched silver tables.
 All data is artificial. It is intended for development and analytics exercises,
 not for real payment processing or fraud decisions.
 
-## Repository contents
-
-| Path | Purpose |
-| --- | --- |
-| `scripts/dim_producer.py` | Creates synthetic customer, card, merchant, and channel dimensions. |
-| `scripts/txn_producer.py` | Creates a chronological transaction fact CSV with injected fraud scenarios. |
-| `data/dimensions/`, `data/fact/` | Local generated CSV inputs and sample fact data (ignored by Git). |
-| `app/` | FastAPI simulation API, event schemas, generator, inference, and Databricks file sink. |
-| `visa-elt-pipeline/transformations/bronze/` | Auto Loader ingestion for dimension and transaction CSVs. |
-| `visa-elt-pipeline/transformations/silver/` | Dimension cleanup/SCD Type 2 processing and transaction deduplication/enrichment. |
-| `pyproject.toml`, `uv.lock` | Python package metadata and locked dependencies. |
+## Architecture
+![System Architecture](./docs/v2.png)
 
 ## Requirements and setup
 
